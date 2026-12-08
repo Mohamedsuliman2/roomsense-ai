@@ -1,0 +1,4 @@
+timestamp,Date,Room_Occupancy_Count,S5_CO2,S5_CO2_Slope,S6_PIR,S7_PIR,S1_Light,S2_Light,S3_Light,S4_Light,S1_Sound,pred,error,near_transition,abs_error
+2018-01-10 15:25:48,2018/01/10,3,370,0.184615384615,1,1,10,11,56,35,0.34,0,True,False,3
+2018-01-10 17:00:46,2018/01/10,3,765,1.74230769231,1,1,114,185,151,24,0.74,2,True,False,1
+2018-01-10 17:08:56,2018/01/10,2,785,1.67307692308,1,1,148,234,179,24,0.19,3,True,True,1

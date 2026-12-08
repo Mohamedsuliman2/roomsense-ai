@@ -1,0 +1,22 @@
+model,params,val_macro_f1,val_accuracy
+Baseline,{},0.2365079365079365,0.8975903614457831
+Logistic Regression,{'C': 0.01},0.8230276989763986,0.9708835341365462
+Logistic Regression,{'C': 0.1},0.9515685907267057,0.9923694779116465
+Logistic Regression,{'C': 1.0},0.9726831754282437,0.9959839357429718
+Logistic Regression,{'C': 10.0},0.9703628147304957,0.9955823293172691
+Decision Tree,"{'max_depth': 3, 'min_samples_leaf': 10}",0.7690961861392629,0.9654618473895582
+Decision Tree,"{'max_depth': 3, 'min_samples_leaf': 1}",0.7690961861392629,0.9654618473895582
+Decision Tree,"{'max_depth': 5, 'min_samples_leaf': 10}",0.7690961861392629,0.9654618473895582
+Decision Tree,"{'max_depth': 5, 'min_samples_leaf': 1}",0.9450496197117411,0.9929718875502008
+Decision Tree,"{'max_depth': 8, 'min_samples_leaf': 10}",0.7690961861392629,0.9654618473895582
+Decision Tree,"{'max_depth': 8, 'min_samples_leaf': 1}",0.9450496197117411,0.9929718875502008
+Decision Tree,"{'max_depth': 12, 'min_samples_leaf': 10}",0.7690961861392629,0.9654618473895582
+Decision Tree,"{'max_depth': 12, 'min_samples_leaf': 1}",0.9436382872488354,0.9927710843373494
+Random Forest,"{'n_estimators': 100, 'max_depth': 10, 'min_samples_leaf': 5}",0.8781368006667556,0.9700803212851405
+Random Forest,"{'n_estimators': 100, 'max_depth': 10, 'min_samples_leaf': 1}",0.8797322876882528,0.9710843373493976
+Random Forest,"{'n_estimators': 100, 'max_depth': None, 'min_samples_leaf': 5}",0.8610651647274269,0.9692771084337349
+Random Forest,"{'n_estimators': 100, 'max_depth': None, 'min_samples_leaf': 1}",0.8834038326737428,0.9714859437751004
+Gradient Boosting,"{'n_estimators': 100, 'learning_rate': 0.05, 'max_depth': 2}",0.8285275664791121,0.9755020080321285
+Gradient Boosting,"{'n_estimators': 100, 'learning_rate': 0.05, 'max_depth': 3}",0.7892792957998241,0.9686746987951808
+Gradient Boosting,"{'n_estimators': 100, 'learning_rate': 0.1, 'max_depth': 2}",0.7857028542671783,0.9682730923694779
+Gradient Boosting,"{'n_estimators': 100, 'learning_rate': 0.1, 'max_depth': 3}",0.7829600566110351,0.9676706827309237

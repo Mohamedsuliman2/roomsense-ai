@@ -1,0 +1,22 @@
+|--- S1_Light <= 92.00
+|   |--- S2_Temp <= 27.38
+|   |   |--- class: 0
+|   |--- S2_Temp >  27.38
+|   |   |--- class: 3
+|--- S1_Light >  92.00
+|   |--- S3_Light <= 72.50
+|   |   |--- S2_Light <= 113.00
+|   |   |   |--- class: 1
+|   |   |--- S2_Light >  113.00
+|   |   |   |--- class: 2
+|   |--- S3_Light >  72.50
+|   |   |--- S2_Light <= 29.50
+|   |   |   |--- S3_Light <= 172.50
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- S3_Light >  172.50
+|   |   |   |   |--- class: 2
+|   |   |--- S2_Light >  29.50
+|   |   |   |--- S3_Light <= 123.00
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- S3_Light >  123.00
+|   |   |   |   |--- truncated branch of depth 2

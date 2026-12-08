@@ -1,0 +1,75 @@
+{
+  "n_test": 2045,
+  "n_errors": 239,
+  "error_rate_by_true_class": {
+    "0": 0.0,
+    "1": null,
+    "2": 0.5699,
+    "3": 0.9254
+  },
+  "most_common_confusions": [
+    {
+      "actual": 3,
+      "predicted": 0,
+      "count": 184
+    },
+    {
+      "actual": 2,
+      "predicted": 3,
+      "count": 53
+    },
+    {
+      "actual": 3,
+      "predicted": 2,
+      "count": 2
+    }
+  ],
+  "errors_off_by_more_than_one": 184,
+  "empty_predicted_occupied": 0,
+  "occupied_predicted_empty": 184,
+  "transition_window_readings": 10,
+  "error_rate_near_transition": 0.3385,
+  "error_rate_away_from_transition": 0.1096,
+  "share_of_errors_near_transition": 0.0921,
+  "co2_mean_first_hour_after_leaving": 748.2,
+  "co2_mean_later_empty": 364.4,
+  "false_occupied_rate_first_hour_after_leaving": 0.0,
+  "false_occupied_rate_later_empty": 0.0,
+  "share_occupied_with_no_motion": 0.2007,
+  "error_rate_occupied_no_motion": 0.8305,
+  "error_rate_occupied_with_motion": 0.8085,
+  "accuracy_by_date": {
+    "2018/01/10": 0.7603,
+    "2018/01/11": 1.0
+  },
+  "lighting_shift": {
+    "dark_threshold_lux": 100,
+    "trainval_occupied": 1589,
+    "trainval_occupied_and_dark": 2,
+    "test_occupied": 294,
+    "test_occupied_and_dark": 184,
+    "test_error_rate_occupied_dark": 1.0,
+    "test_error_rate_occupied_lit": 0.5,
+    "test_dark_occupied_predicted_empty": 184,
+    "test_dark_occupied_time_range": [
+      "2018-01-10 15:25:48",
+      "2018-01-10 17:00:15"
+    ],
+    "test_dark_occupied_co2_start_end": [
+      370,
+      760
+    ],
+    "test_dark_occupied_share_with_motion": 0.7663,
+    "test_dark_occupied_true_classes": {
+      "3": 184
+    },
+    "light_summary": "max of S1-S4_Light"
+  },
+  "random_split_info": {
+    "random_train_rows": 8103,
+    "chrono_train_rows": 8066,
+    "low_light_occupied_total": 186,
+    "low_light_occupied_in_random_train": 151,
+    "january_rows_in_random_train": 1640
+  }
+}

@@ -1,0 +1,5 @@
+group,rows,light_max_lux_mean,co2_ppm_mean,temp_c_mean,sound_v_mean,share_with_motion,share_predicted_empty
+"Test, occupied, low light",184,35.2011,532.038,25.8124,0.2766,0.7663,1.0
+"Test, occupied, well lit",110,229.9545,819.5455,25.9731,0.3434,0.8545,0.0
+"Train+val, occupied",1589,194.7338,718.1026,26.0316,0.4594,0.5859,
+"Train+val, empty",6477,16.2693,408.4051,25.3573,0.0684,0.0034,

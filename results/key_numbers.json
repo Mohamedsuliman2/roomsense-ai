@@ -1,0 +1,268 @@
+{
+  "mode": "full",
+  "dataset": {
+    "rows": 10129,
+    "sensor_columns": 16,
+    "modalities": 5,
+    "classes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "class_counts": {
+      "0": 8228,
+      "1": 459,
+      "2": 748,
+      "3": 694
+    },
+    "empty_share": 0.8123,
+    "unique_dates": 7,
+    "occupied_dates": [
+      "2017/12/22",
+      "2017/12/23",
+      "2018/01/10"
+    ],
+    "n_occupied_dates": 3,
+    "time_range": [
+      "2017-12-22 10:49:41",
+      "2018-01-11 09:00:09"
+    ],
+    "sessions": 3
+  },
+  "split": [
+    {
+      "partition": "train",
+      "rows": 3086,
+      "share": 0.305,
+      "start": "2017-12-22 10:49:41",
+      "end": "2017-12-23 13:59:58",
+      "class_0": 2007,
+      "class_1": 321,
+      "class_2": 395,
+      "class_3": 363
+    },
+    {
+      "partition": "val",
+      "rows": 4980,
+      "share": 0.492,
+      "start": "2017-12-23 14:10:11",
+      "end": "2017-12-26 09:10:01",
+      "class_0": 4470,
+      "class_1": 138,
+      "class_2": 242,
+      "class_3": 130
+    },
+    {
+      "partition": "test",
+      "rows": 2045,
+      "share": 0.202,
+      "start": "2018-01-10 15:25:48",
+      "end": "2018-01-11 09:00:09",
+      "class_0": 1751,
+      "class_1": 0,
+      "class_2": 93,
+      "class_3": 201
+    }
+  ],
+  "primary_model": "Logistic Regression",
+  "models": {
+    "Baseline": {
+      "val_accuracy": 0.8975903614457831,
+      "val_macro_f1": 0.2365079365079365,
+      "test_accuracy": 0.8562347188264059,
+      "test_macro_f1_observed": 0.30751668422901296,
+      "test_macro_f1_fixed4": 0.23063751317175973,
+      "test_balanced_accuracy": 0.3333333333333333,
+      "test_mae": 0.38581907090464546,
+      "test_within_one": 0.8562347188264059,
+      "random_macro_f1": 0.2241285403050109,
+      "random_accuracy": 0.8124383020730503,
+      "dec_random_macro_f1": 0.22268041237113403
+    },
+    "Logistic Regression": {
+      "val_accuracy": 0.9959839357429718,
+      "val_macro_f1": 0.9726831754282437,
+      "test_accuracy": 0.8831295843520782,
+      "test_macro_f1_observed": 0.5513993817336583,
+      "test_macro_f1_fixed4": 0.41354953630024377,
+      "test_balanced_accuracy": 0.5015781308511208,
+      "test_mae": 0.29682151589242056,
+      "test_within_one": 0.9100244498777507,
+      "random_macro_f1": 0.9822481113571369,
+      "random_accuracy": 0.9945705824284304,
+      "dec_random_macro_f1": 0.983115652869609
+    },
+    "Decision Tree": {
+      "val_accuracy": 0.9929718875502008,
+      "val_macro_f1": 0.9450496197117411,
+      "test_accuracy": 0.882640586797066,
+      "test_macro_f1_observed": 0.5478286745402382,
+      "test_macro_f1_fixed4": 0.4108715059051786,
+      "test_balanced_accuracy": 0.4960680468624619,
+      "test_mae": 0.29731051344743276,
+      "test_within_one": 0.9100244498777507,
+      "random_macro_f1": 0.9837231358109287,
+      "random_accuracy": 0.9955577492596249,
+      "dec_random_macro_f1": 0.974902574430808
+    },
+    "Random Forest": {
+      "val_accuracy": 0.9714859437751004,
+      "val_macro_f1": 0.8834038326737428,
+      "test_accuracy": 0.8777506112469438,
+      "test_macro_f1_observed": 0.5083220605554458,
+      "test_macro_f1_fixed4": 0.3812415454165844,
+      "test_balanced_accuracy": 0.46215160755362966,
+      "test_mae": 0.30220048899755503,
+      "test_within_one": 0.9100244498777507,
+      "random_macro_f1": 0.9902839629611485,
+      "random_accuracy": 0.9970384995064165,
+      "dec_random_macro_f1": 0.9954082402574865
+    },
+    "Gradient Boosting": {
+      "val_accuracy": 0.9755020080321285,
+      "val_macro_f1": 0.8285275664791121,
+      "test_accuracy": 0.8635696821515892,
+      "test_macro_f1_observed": 0.35359416535022653,
+      "test_macro_f1_fixed4": 0.2651956240126699,
+      "test_balanced_accuracy": 0.3582089552238806,
+      "test_mae": 0.317359413202934,
+      "test_within_one": 0.9090464547677262,
+      "random_macro_f1": 0.9863721271981643,
+      "random_accuracy": 0.9960513326752222,
+      "dec_random_macro_f1": 0.9840583093680285
+    }
+  },
+  "primary_test": {
+    "false_empty_rate": 0.6258503401360545,
+    "false_occupied_rate": 0.0,
+    "three_pred_empty_rate": 0.9154228855721394,
+    "empty_vs_occupied_accuracy": 0.9100244498777507,
+    "always_empty_accuracy": 0.8562347188264059
+  },
+  "sensor": {
+    "full_val": 0.9726831754282437,
+    "criterion": 0.9426831754282436,
+    "n_meeting": 16,
+    "light_only_val": 0.999069505590034,
+    "light_only_test": 0.5478286745402382,
+    "full_test": 0.5513993817336583,
+    "selected": {
+      "1": {
+        "modalities": "Light",
+        "val": 0.999069505590034,
+        "test": 0.5478286745402382
+      },
+      "2": {
+        "modalities": "Light + CO2",
+        "val": 0.999069505590034,
+        "test": 0.5478286745402382
+      },
+      "3": {
+        "modalities": "Light + CO2 + Motion",
+        "val": 0.999069505590034,
+        "test": 0.5478286745402382
+      },
+      "4": {
+        "modalities": "Temperature + Light + Sound + Motion",
+        "val": 0.9985260680802802,
+        "test": 0.5376256657159059
+      },
+      "5": {
+        "modalities": "Temperature + Light + Sound + CO2 + Motion",
+        "val": 0.9726831754282437,
+        "test": 0.5513993817336583
+      }
+    },
+    "without_light_val": 0.5028999865113017
+  },
+  "privacy": {
+    "A: All five modalities": {
+      "val": 0.9726831754282437,
+      "test": 0.5513993817336583
+    },
+    "B: No motion": {
+      "val": 0.9624416451544984,
+      "test": 0.5688582985110385
+    },
+    "C: No motion, no sound": {
+      "val": 0.9553290354141163,
+      "test": 0.5843027854674766
+    }
+  },
+  "group_importance": {
+    "Light": 0.7027758335843463,
+    "CO2": 0.22488169242774472,
+    "Temperature": 0.10768439494309863,
+    "Sound": 0.00854476283984935,
+    "Motion": -0.006813871490126499
+  },
+  "low_light": {
+    "trainval_occupied": 1589,
+    "trainval_occupied_and_dark": 2,
+    "test_occupied": 294,
+    "test_occupied_and_dark": 184,
+    "test_dark_occupied_predicted_empty": 184,
+    "test_dark_occupied_time_range": [
+      "2018-01-10 15:25:48",
+      "2018-01-10 17:00:15"
+    ],
+    "test_dark_occupied_co2_start_end": [
+      370,
+      760
+    ],
+    "test_dark_occupied_share_with_motion": 0.7663,
+    "dark_threshold_lux": 100,
+    "light_summary": "max of S1-S4_Light"
+  },
+  "three_person_test": {
+    "total": 201,
+    "predicted_empty": 184
+  },
+  "random_split_info": {
+    "random_train_rows": 8103,
+    "chrono_train_rows": 8066,
+    "low_light_occupied_total": 186,
+    "low_light_occupied_in_random_train": 151,
+    "january_rows_in_random_train": 1640
+  },
+  "examples": {
+    "A: well lit": {
+      "timestamp": "2018-01-10 17:01:17",
+      "actual": 3,
+      "predicted": 3,
+      "light": [
+        133,
+        216,
+        172,
+        25
+      ],
+      "co2": 770,
+      "pir": [
+        1,
+        1
+      ],
+      "temp_s1": 25.88,
+      "sound_s1": 0.12
+    },
+    "B: low light": {
+      "timestamp": "2018-01-10 15:25:48",
+      "actual": 3,
+      "predicted": 0,
+      "light": [
+        10,
+        11,
+        56,
+        35
+      ],
+      "co2": 370,
+      "pir": [
+        1,
+        1
+      ],
+      "temp_s1": 25.5,
+      "sound_s1": 0.34
+    }
+  },
+  "runtime_seconds": 31.6
+}
