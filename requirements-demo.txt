@@ -1,0 +1,3 @@
+-r requirements.txt
+# Optional dashboard only. The core pipeline never needs it.
+streamlit==1.68.0
